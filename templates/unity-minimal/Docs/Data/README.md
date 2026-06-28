@@ -10,3 +10,10 @@
 - `TestRun/`：JSON-first 的冒烟与验收请求。
 
 不要把生成报告放在这里；生成产物统一写入 `Generated/`。
+
+## ProtoDataPipeline
+
+- `Tables/`：CSV 真源，默认三行表头：类型、字段名、注释。
+- `Proto/Common|Protocols|Tables/`：长期维护的 protobuf schema。
+- `Tools/ProtoDataPipeline/protodata_cli.py build-gamedata`：生成 `GameData/Bytes/*.bytes`、JSON 预览、schema 预览和报告。
+- `Tools/ProtoDataPipeline/protodata_cli.py copy-to-streaming-assets`：同步运行时 `.bytes` 到 `Game/UnityProject/Assets/StreamingAssets/GameData/`。

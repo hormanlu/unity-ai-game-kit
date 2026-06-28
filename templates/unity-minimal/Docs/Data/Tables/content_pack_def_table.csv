@@ -1,0 +1,4 @@
+string,string,string,repeated string,string,string,string,repeated string,int32,bool
+pack_id,display_name,pack_type,platforms,min_client_version,entitlement_key,default_state,dependencies,sort_order,enabled
+内容包ID,显示名,包类型,平台,最低客户端版本,权益key,默认状态,依赖包,排序,是否启用
+base_game,Base Game,base,Standalone|iOS|Android,0.1.0,,enabled,,0,true

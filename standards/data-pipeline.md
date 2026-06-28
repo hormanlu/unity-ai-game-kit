@@ -46,12 +46,13 @@ Generated/
 5. 运行最小相关数据验证。
 6. 汇报生成产物和未解决的 schema 风险。
 
-## 演进路径
+## ProtoDataPipeline 最小闭环
 
-第一版 kit 只定义契约。项目专属管线可以先保持简单，后续逐步接入：
+kit 模板必须自带 ProtoDataPipeline 最小闭环：
 
-- CSV 到 protobuf bytes 的构建链路。
-- TestRun JSON request manifest。
-- Schema 预览报告。
-- 运行时数据目录。
-- 内容包或 DLC 表分片。
+- CSV 真源位于 `Docs/Data/Tables/`，默认三行表头：类型、字段名、注释。
+- Proto 真源位于 `Docs/Data/Proto/Common|Protocols|Tables/`。
+- `Tools/ProtoDataPipeline/protodata_cli.py generate-csharp` 从 proto 生成 Unity C# 到 `Assets/Scripts/Generated/`。
+- `Tools/ProtoDataPipeline/protodata_cli.py build-gamedata` 从 CSV + proto 生成 `GameData/Bytes/*.bytes`、JSON 预览、schema 预览和报告。
+- `Tools/ProtoDataPipeline/protodata_cli.py copy-to-streaming-assets` 将运行时数据同步到 `Assets/StreamingAssets/GameData/`。
+- 内容包或 DLC 表分片放 `Docs/Data/Packs/<pack_id>/Tables/`，不得覆盖主包 schema。

@@ -1,0 +1,4 @@
+string,string,int32,bool
+id,display_name,value,enabled
+样例ID,显示名,数值,是否启用
+sample_001,Sample Row,100,true

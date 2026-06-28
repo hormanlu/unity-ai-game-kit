@@ -61,6 +61,8 @@ Unity 工程位于 `Game/UnityProject/`，主要目录职责如下：
 | `Assets/Shaders/` | 项目级 Shader/ShaderGraph | 公共或项目级 Shader 单独管理；VFX 包私有 Shader 可在 `Assets/Res/VFX/Shared/Shaders/` |
 | `Assets/Settings/` | 配置资产 | 渲染管线、Volume、项目级 profile 和全局 ScriptableObject |
 
+默认渲染管线使用 URP；`GraphicsSettings.asset` 和所有 Quality level 必须指向 `Assets/Settings/RenderPipeline/GameKit_URP_Asset.asset`，不得回退到 Built-in Render Pipeline。
+
 硬性规则：
 
 - 原始模型、贴图、音频、字体、VFX 包和场景素材先进入 `Assets/Res/<资源类型或业务域>/...`。

@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package ai.gamekit.tables;
+
+option csharp_namespace = "AI.Generated.Tables";
+
+message ContentPackDefTable {
+  repeated ContentPackDefTableRow rows = 1;
+}
+
+message ContentPackDefTableRow {
+  string pack_id = 1;
+  string display_name = 2;
+  string pack_type = 3;
+  repeated string platforms = 4;
+  string min_client_version = 5;
+  string entitlement_key = 6;
+  string default_state = 7;
+  repeated string dependencies = 8;
+  int32 sort_order = 9;
+  bool enabled = 10;
+}

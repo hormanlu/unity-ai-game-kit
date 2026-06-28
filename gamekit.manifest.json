@@ -99,7 +99,21 @@
       "Game/UnityProject/Assets/Res/UI/Shared/.gitkeep",
       "Game/UnityProject/Assets/Res/VFX/Shared/Materials/.gitkeep",
       "Game/UnityProject/Assets/Res/VFX/Shared/Shaders/.gitkeep",
-      "Game/UnityProject/Assets/Res/VFX/Shared/Textures/.gitkeep"
+      "Game/UnityProject/Assets/Res/VFX/Shared/Textures/.gitkeep",
+      "Tools/ProtoDataPipeline/protodata_cli.py",
+      "Tools/ProtoDataPipeline/README.md",
+      "Docs/Data/Proto/Common/common_geometry.proto",
+      "Docs/Data/Proto/Tables/content_pack_def_table.proto",
+      "Docs/Data/Proto/Tables/sample_game_data_table.proto",
+      "Docs/Data/Tables/content_pack_def_table.csv",
+      "Docs/Data/Tables/sample_game_data_table.csv",
+      "GameData/Bytes",
+      "Game/UnityProject/Assets/StreamingAssets/GameData",
+      "Game/UnityProject/Assets/Settings/RenderPipeline/GameKit_URP_Asset.asset",
+      "Game/UnityProject/Assets/Settings/RenderPipeline/GameKit_URP_Renderer.asset",
+      "Game/UnityProject/Assets/Settings/RenderPipeline/GameKit_UniversalRenderPipelineGlobalSettings.asset",
+      "Game/UnityProject/ProjectSettings/GraphicsSettings.asset",
+      "Game/UnityProject/ProjectSettings/QualitySettings.asset"
     ]
   }
 }

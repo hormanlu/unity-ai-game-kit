@@ -72,6 +72,13 @@ def copy_packages(target_dir: Path, package_ids: list[str]) -> None:
         shutil.copytree(src, dst)
 
 
+
+def remove_template_package_lock(target_dir: Path) -> None:
+    package_lock_path = target_dir / "Game" / "UnityProject" / "Packages" / "packages-lock.json"
+    if package_lock_path.exists():
+        package_lock_path.unlink()
+
+
 def normalize_project_manifest(target_dir: Path, package_ids: list[str]) -> None:
     manifest_path = target_dir / "Game" / "UnityProject" / "Packages" / "manifest.json"
     if not manifest_path.exists():
@@ -123,6 +130,7 @@ def main() -> int:
     ensure_safe_target(target_dir, args.force)
 
     copy_tree(KIT_ROOT / template["path"], target_dir)
+    remove_template_package_lock(target_dir)
     copy_packages(target_dir, manifest["packages"])
     normalize_project_manifest(target_dir, manifest["packages"])
     personalize_project(target_dir, args.project_name)

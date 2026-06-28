@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package ai.gamekit.tables;
+
+option csharp_namespace = "AI.Generated.Tables";
+
+message SampleGameDataTable {
+  repeated SampleGameDataTableRow rows = 1;
+}
+
+message SampleGameDataTableRow {
+  string id = 1;
+  string display_name = 2;
+  int32 value = 3;
+  bool enabled = 4;
+}

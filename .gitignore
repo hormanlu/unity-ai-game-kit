@@ -74,6 +74,8 @@ Generated/**
 /Game/**/*.mdb
 
 # Unity Packages should keep manifest and lock files, but ignore transient backups.
+# Template package locks are machine/generated and contain template-relative local package paths.
+/templates/**/Game/**/[Pp]ackages/packages-lock.json
 /Game/**/[Pp]ackages/packages-lock.json.bak
 
 # Unity generated Addressables / copied runtime data.

@@ -57,3 +57,14 @@
 - `git-submodule-sync.md`
 - `unity-engineering-guidelines.md`
 - `common-pitfalls.md`
+
+## Data Pipeline
+
+- CSV/proto 真源放在 `Docs/Data/Tables/` 和 `Docs/Data/Proto/`。
+- 使用 `Tools/ProtoDataPipeline/protodata_cli.py build-gamedata` 生成 `GameData/Bytes/`，再同步到 `Assets/StreamingAssets/GameData/`。
+- 不要手改 `GameData/Bytes/`、`Generated/ProtoDataPipeline/` 或 `Assets/Scripts/Generated/` 里的生成产物。
+
+## Render Pipeline
+
+- 模板默认使用 URP，禁止切回 Built-in Render Pipeline。
+- URP 资产统一放在 `Assets/Settings/RenderPipeline/`。
