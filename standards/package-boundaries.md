@@ -43,7 +43,7 @@ Layer 1: Atomic Packages
 Layer 2: com.ai.framework
   原子能力组合层，提供跨包桥接、默认子系统和业务友好 API。
 
-Layer 3: AI.ProjectUnity.Runtime / AI.Runtime
+Layer 3: AI.GameKit.Runtime / AI.Runtime
   当前项目业务层，承载《滑阵三国》的玩法实现。
 ```
 
@@ -126,7 +126,7 @@ Package 命名：
 - 某个原子包为了发布事件而依赖 Event，但这不是该能力成立的必要条件。
 - 某个原子包开始提供业务门面或默认跨包流程。
 - 某个类型在两个以上原子包中被复制。
-- `AI.ProjectUnity.Runtime.asmdef` 引用越来越多，且业务代码需要手动拼装大量底层对象。
+- `AI.GameKit.Runtime.asmdef` 引用越来越多，且业务代码需要手动拼装大量底层对象。
 
 ## 6. 当前 Package 作用域
 
@@ -399,7 +399,7 @@ Package 命名：
 - 只是为了减少业务引用数量，但没有真实组合逻辑，不应进入 Framework。
 - 需要长期维护大量游戏配置和关卡逻辑，不能进入 Framework。
 
-### 6.6 `AI.ProjectUnity.Runtime`
+### 6.6 `AI.GameKit.Runtime`
 
 定位：
 

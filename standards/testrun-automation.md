@@ -65,7 +65,7 @@ python Tools/testrun_cli.py verify --scope battle-ui --timeout-seconds 240
 | `battle-core` | 战斗规则、Replay、确定性 | `battle formal` + `battle replay` + 400 能力 registry / semantic matrix |
 | `battle-ui` | Battle UI、飘字、场景表现 | `phase1-formal-screens` + `battle formal` |
 | `ui` | UI prefab / screen / registry | formal screens + HomeLobby redesign |
-| `save` | 存档、PlayerData、proto | `AI.ProjectUnity.Tests` |
+| `save` | 存档、PlayerData、proto | `AI.GameKit.Tests` |
 | `showcase` | 主城巡检、整体验收 | `home-tour` |
 | `player-runtime` | LAN 联机、多 App 实例、Runtime Driver 本身改动 | packaged app ping + Runtime Driver 冒烟，需显式传 `--app-path` |
 | `runtime-e2e` | 打包后端到端收口 / 用户明确要求 | packaged app 主流程，需显式传 `--app-path`，低优先级 |

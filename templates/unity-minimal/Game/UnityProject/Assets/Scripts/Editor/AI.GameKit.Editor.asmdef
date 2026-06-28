@@ -1,0 +1,26 @@
+{
+    "name": "AI.GameKit.Editor",
+    "rootNamespace": "AI.Editor",
+    "references": [
+        "AI.GameKit.Runtime",
+        "AI.GameKit.Generated",
+        "AI.Core.Subsystem.Editor",
+        "AI.Framework.Editor",
+        "AI.TestRun.Editor",
+        "AI.UIBuilder.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "noEngineReferences": false
+}

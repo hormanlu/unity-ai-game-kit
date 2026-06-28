@@ -1,0 +1,27 @@
+{
+    "name": "AI.GameKit.Runtime",
+    "rootNamespace": "AI.Runtime",
+    "references": [
+        "AI.Affix.Runtime",
+        "AI.Core.Subsystem.Runtime",
+        "AI.Assets.Runtime",
+        "AI.UI.Runtime",
+        "AI.Event.Runtime",
+        "AI.Event.Subsystem.Runtime",
+        "AI.GameplayTags.Runtime",
+        "AI.GameplayAbility.Runtime",
+        "AI.Framework.Runtime",
+        "AI.TestRun.Core",
+        "AI.GameKit.Generated",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

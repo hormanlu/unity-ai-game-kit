@@ -1,0 +1,27 @@
+{
+    "name": "AI.GameKit.Tests",
+    "rootNamespace": "AI.GameKit.Tests",
+    "references": [
+        "AI.GameKit.Runtime",
+        "AI.GameKit.Generated",
+        "AI.Affix.Runtime",
+        "AI.GameplayAbility.Runtime",
+        "AI.GameplayTags.Runtime",
+        "AI.Core.Subsystem.Runtime",
+        "AI.Framework.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "noEngineReferences": false
+}

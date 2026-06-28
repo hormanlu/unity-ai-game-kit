@@ -72,6 +72,21 @@ def copy_packages(target_dir: Path, package_ids: list[str]) -> None:
         shutil.copytree(src, dst)
 
 
+def normalize_project_manifest(target_dir: Path, package_ids: list[str]) -> None:
+    manifest_path = target_dir / "Game" / "UnityProject" / "Packages" / "manifest.json"
+    if not manifest_path.exists():
+        return
+    with manifest_path.open("r", encoding="utf-8") as file:
+        package_manifest = json.load(file)
+    dependencies = package_manifest.setdefault("dependencies", {})
+    for package_id in package_ids:
+        if package_id in dependencies:
+            dependencies[package_id] = f"file:../../../packages/{package_id}"
+    with manifest_path.open("w", encoding="utf-8") as file:
+        json.dump(package_manifest, file, ensure_ascii=False, indent=2)
+        file.write("\n")
+
+
 def personalize_project(target_dir: Path, project_name: str) -> None:
     replacements = {
         "UnityAIGameKitProject": project_name,
@@ -109,6 +124,7 @@ def main() -> int:
 
     copy_tree(KIT_ROOT / template["path"], target_dir)
     copy_packages(target_dir, manifest["packages"])
+    normalize_project_manifest(target_dir, manifest["packages"])
     personalize_project(target_dir, args.project_name)
     write_lock(target_dir, args.project_name, template_id, manifest)
 

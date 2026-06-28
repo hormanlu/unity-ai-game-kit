@@ -61,7 +61,17 @@
       "Game/UnityProject/Assets/Bootstrap.unity",
       "Game/UnityProject/Assets/Bootstrap.unity.meta",
       "Docs/Data/TestRun/Framework/testrun-package-smoke.json",
-      "gamekit.lock"
+      "gamekit.lock",
+      "Game/UnityProject/Assets/Scripts/BootstrapEntry.cs",
+      "Game/UnityProject/Assets/Scripts/Runtime/AI.GameKit.Runtime.asmdef",
+      "Game/UnityProject/Assets/Scripts/Runtime/Entry/ProjectRuntimeAssembly.cs",
+      "Game/UnityProject/Assets/Scripts/Editor/AI.GameKit.Editor.asmdef",
+      "Game/UnityProject/Assets/Scripts/Editor/ProjectEditorAssembly.cs",
+      "Game/UnityProject/Assets/Scripts/Shared/.gitkeep",
+      "Game/UnityProject/Assets/Scripts/Tests/EditMode/AI.GameKit.Tests.asmdef",
+      "Game/UnityProject/Assets/Scripts/Tests/PlayMode/.gitkeep",
+      "Game/UnityProject/Assets/Scripts/Generated/AI.GameKit.Generated.asmdef",
+      "Game/UnityProject/Assets/Scripts/Generated/ProjectGeneratedAssembly.cs"
     ]
   }
 }
