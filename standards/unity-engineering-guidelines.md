@@ -24,14 +24,53 @@ Unity 工程位于 `Game/UnityProject/`，主要目录职责如下：
 | `Assets/Scripts/Shared/` | 跨 Runtime/Editor 的共享代码 | 仅放确实需要共享的纯 C# 类型，避免变成杂物目录 |
 | `Assets/Scripts/Tests/EditMode/` | 编辑器测试 | 放数据校验、纯逻辑、导入校验和工具测试 |
 | `Assets/Scripts/Tests/PlayMode/` | 运行时测试 | 放场景流程、MonoBehaviour、协程、输入和表现联调测试 |
-| `Assets/Res/` | 项目资源根 | 放项目常规资源，按类型和业务继续细分 |
+| `Assets/Res/` | 项目资源根 | 放原始/导入后的常规资产，按资源类型或业务域继续细分 |
+| `Assets/Res/Prefabs/` | Prefab 真源 | 所有处理后的可实例化 Prefab 统一放这里，再按资产分类细分 |
+| `Assets/Shaders/` | 项目级 Shader | 放项目自研或改造后的 Shader/ShaderGraph，不混入普通资源目录 |
+| `Assets/Settings/` | Unity/渲染/运行时配置资产 | 放 RenderPipeline、VolumeProfile、项目级 ScriptableObject 设置 |
 | `Assets/Resources/` | Unity `Resources` 目录 | 只放启动阶段必须直接 `Resources.Load` 的极少资源 |
 | `Assets/StreamingAssets/` | 原样随包资源 | 放必须以文件形式读取的外部数据，不滥用 |
 | `Assets/Plugins/` | Native 插件/DLL | 只放必要插件，并明确平台导入设置 |
 | `Packages/com.ai.core.subsystem/` | 内嵌子系统内核包 | 作为工程运行时架构核心，不放具体业务玩法 |
 | `ProjectSettings/` | Unity 项目设置 | 必须入库，保证团队打开工程一致 |
 
-### 2.2 子系统架构思想
+### 2.2 资产目录细则
+
+资产目录遵循“原始资产按类型或业务域沉淀，处理后的 Prefab 统一收口”的原则：
+
+| 目录 | 放置内容 | 约束 |
+|---|---|---|
+| `Assets/Res/Animation/` | AnimationClip、AnimatorController、Timeline 片段依赖 | 按角色、UI、战斗或业务域继续细分 |
+| `Assets/Res/Audio/BGM/` | 背景音乐 | 使用可读业务名，避免临时编号直接入库 |
+| `Assets/Res/Audio/SFX/` | 音效 | 可按 `UI`、`Battle`、`Unit`、`Item` 等领域细分 |
+| `Assets/Res/Characters/` | 角色原始/导入资产 | 每个角色或资产包下可放 `FBX/`、`Materials/`、`Textures/`、`Animations/` |
+| `Assets/Res/Environment/` | 场景环境原始/导入资产 | 地形、建筑、装饰、场景贴图按环境包或关卡域归档 |
+| `Assets/Res/Texture/` | 通用贴图 | 不属于 UI、角色、VFX 或场景局部资产的贴图才放这里 |
+| `Assets/Res/UI/` | UI 图集、图标、字体资源 | 页面 Prefab 不放这里，统一放 `Assets/Res/Prefabs/UI/` |
+| `Assets/Res/VFX/` | 特效原始/导入资源 | 公共依赖放 `Assets/Res/VFX/Shared/Materials|Textures|Shaders/` |
+| `Assets/Res/Fonts/` | 字体、TMP FontAsset、字符集 | 字体授权说明必须保留在同目录或文档中 |
+| `Assets/Res/Scenes/` | 业务场景资源 | 可按 `Battle`、`Home`、`Puzzle`、`Shared` 等域拆分 |
+| `Assets/Res/ContentPacks/` | 内容包资源 | DLC、章节、活动等增量资源按 pack id 隔离 |
+| `Assets/Res/Prefabs/Characters/` | 角色 Prefab | 由角色原始资产处理得到，不能散落在角色源目录里 |
+| `Assets/Res/Prefabs/UI/` | UI Prefab | 页面、通用组件、弹窗、HUD 按 UI 域继续细分 |
+| `Assets/Res/Prefabs/VFX/` | VFX Prefab | 特效成品 Prefab，依赖资源仍留在 `Assets/Res/VFX/` |
+| `Assets/Res/Prefabs/Environment/` | 环境/装饰 Prefab | 由 Environment、Decorations 等源资产组装得到 |
+| `Assets/Res/Prefabs/Scene/` | 场景组合 Prefab | 关卡块、场景模板、可复用布景组合 |
+| `Assets/Res/Prefabs/Gameplay/` | 玩法对象 Prefab | 道具、机关、棋子、投射物等玩法实例 |
+| `Assets/Res/Prefabs/Shared/` | 跨域共享 Prefab | 仅放确实被多个域复用的成品 Prefab |
+| `Assets/Shaders/` | 项目级 Shader/ShaderGraph | 公共或项目级 Shader 单独管理；VFX 包私有 Shader 可在 `Assets/Res/VFX/Shared/Shaders/` |
+| `Assets/Settings/` | 配置资产 | 渲染管线、Volume、项目级 profile 和全局 ScriptableObject |
+
+硬性规则：
+
+- 原始模型、贴图、音频、字体、VFX 包和场景素材先进入 `Assets/Res/<资源类型或业务域>/...`。
+- 所有处理、组装、裁剪、绑定脚本后的 Prefab 成品必须进入 `Assets/Res/Prefabs/<分类>/...`。
+- 不在 `Assets/Res/` 根目录直接堆文件；根目录只保留分类目录和必要说明文件。
+- 不把 Shader 散落在 Prefab、Material 或业务目录；项目级 Shader 放 `Assets/Shaders/`，包内共享 VFX Shader 才放 `Assets/Res/VFX/Shared/Shaders/`。
+- Materials 优先贴近所属资产域，例如角色材质在 `Characters/<AssetId>/Materials/`，VFX 公共材质在 `VFX/Shared/Materials/`；只有跨全项目复用的材质才进入 `Assets/Res/Materials/`。
+- `Assets/Resources/` 只能作为启动兜底，不作为常规资源管理方案；常规加载应走直接引用、Addressables 或资源索引。
+
+### 2.3 子系统架构思想
 
 kit 提供 `com.ai.core.subsystem` 内嵌包，核心思想包括：
 

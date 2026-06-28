@@ -25,7 +25,10 @@
 
 - Runtime 代码放在 `Game/UnityProject/Assets/Scripts/Runtime/`。
 - Editor-only 代码放在 `Game/UnityProject/Assets/Scripts/Editor/`。
-- 项目专属资源放在 `Game/UnityProject/Assets/Res/`。
+- 项目专属原始/导入资产放在 `Game/UnityProject/Assets/Res/`，按资源类型或业务域细分。
+- 所有处理后的 Prefab 成品统一放在 `Game/UnityProject/Assets/Res/Prefabs/`，再按 `Characters`、`UI`、`VFX`、`Environment`、`Scene`、`Gameplay`、`Shared` 分类。
+- 项目级 Shader/ShaderGraph 单独放在 `Game/UnityProject/Assets/Shaders/`，不要散落在 Prefab、Material 或业务目录。
+- `Game/UnityProject/Assets/Resources/` 只放启动兜底资源，不作为常规资源目录。
 - 可复用的运行时或编辑器基础设施应反哺到 Unity AI Game Kit packages。
 - Unity 工程根目录是 `Game/UnityProject/`。
 - 默认 Bootstrap 场景是 `Game/UnityProject/Assets/Bootstrap.unity`。
