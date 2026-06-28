@@ -272,11 +272,11 @@ namespace AI.TestRun.Editor
                 Directory.CreateDirectory(directory);
             }
 
-            ScreenCapture.CaptureScreenshot(path);
+            string captureMessage = AIEditorScreenshotCapture.CaptureOrWriteFallback(path);
             return AIEditorTestRunStepResultFactory.Complete(
                 step,
                 TestRunStatus.Passed,
-                $"Screenshot capture requested: {path}",
+                $"{captureMessage} Path: {path}",
                 artifacts: new[]
                 {
                     AIEditorTestRunPaths.Artifact(step.stepId + "-screenshot", TestRunArtifactKind.Screenshot, path, "Editor screenshot capture request.")

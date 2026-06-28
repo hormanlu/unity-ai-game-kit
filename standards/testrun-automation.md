@@ -545,3 +545,9 @@ Game/UnityProject/Assets/Scripts/Editor/TestRun/BattleFastSmokeCommands.cs
 ```
 
 这些入口只验证快速、无 UI、确定性的 Battle P0 smoke：`fast` 跑目录烟测，`win` 验证 Boss 胜利，`lose` 验证满盘失败，`replay` 验证同 seed 复现一致性。
+
+## Screenshot Capture Compatibility
+
+- TestRun 截图能力必须收口在 `com.ai.testrun.editor` 或运行时 TestRun handler 中，不允许业务代码直接依赖 `ScreenCapture`。
+- Editor 侧使用 `AIEditorScreenshotCapture` 适配器：优先通过反射调用 `UnityEngine.ScreenCapture`，不可用时写入 fallback PNG，避免 Unity 版本或程序集差异导致编译失败。
+- 运行时截图优先使用 `WaitForEndOfFrame + Texture2D.ReadPixels` 的协程路径，避免直接依赖 `ScreenCapture.CaptureScreenshot`。

@@ -85,6 +85,15 @@ kit 提供 `com.ai.core.subsystem` 内嵌包，核心思想包括：
 
 因此不建议另起一套全局单例框架，而应优先沿用“子系统 + 组件 + 数据配置 + 事件/消息 + 明确生命周期”的架构路线。
 
+kit 模板必须自带以下通用预置系统，避免每个新项目重复适配启动基础设施：
+
+- `AILogSystem`：统一日志入口。
+- `AISettingsSystem`：提供默认 `AIUISettings` 与 `AIGameDataSettings`。
+- `AIResSystem`：默认封装 Addressables `IAIAssetProvider`。
+- `AIUISystem`：负责 `UIRoot` 加载/兜底创建、`UIScreenRuntime` 注入、UI 层级解析和页面打开关闭。
+- `AIGameDataSystem`：默认读取 `StreamingAssets/GameData/*.bytes`，为项目业务表解析提供统一入口。
+- `Assets/Res/Prefabs/UI/UIRoot.prefab`：提供可编辑的 UGUI 根节点、CanvasScaler、SafeArea 和 `Static/Hud/Screen/Popup/Overlay/Floating` 层级。
+
 ## 3. 宏观架构原则
 
 ### 3.1 推荐分层

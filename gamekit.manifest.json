@@ -124,7 +124,17 @@
       "Game/UnityProject/Assets/Plugins/Sirenix/Assemblies/Sirenix.OdinInspector.Attributes.dll",
       "Game/UnityProject/Assets/Plugins/Sirenix/Assemblies/Sirenix.OdinInspector.Editor.dll",
       "Game/UnityProject/Assets/Plugins/Sirenix/Assemblies/Sirenix.Serialization.dll",
-      "Game/UnityProject/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/InspectorConfig.asset"
+      "Game/UnityProject/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/InspectorConfig.asset",
+      "Game/UnityProject/Assets/Scripts/Runtime/Systems/Core/Log/AILogSystem.cs",
+      "Game/UnityProject/Assets/Scripts/Runtime/Systems/Core/Settings/AIProjectSettings.cs",
+      "Game/UnityProject/Assets/Scripts/Runtime/Systems/Core/Settings/AIUISettings.cs",
+      "Game/UnityProject/Assets/Scripts/Runtime/Systems/Core/Settings/AIGameDataSettings.cs",
+      "Game/UnityProject/Assets/Scripts/Runtime/Systems/Core/Settings/AISettingsSystem.cs",
+      "Game/UnityProject/Assets/Scripts/Runtime/Systems/Core/Res/AIResSystem.cs",
+      "Game/UnityProject/Assets/Scripts/Runtime/Systems/Core/UI/AIUISystem.cs",
+      "Game/UnityProject/Assets/Scripts/Runtime/Systems/Core/GameData/AIGameDataSystem.cs",
+      "Game/UnityProject/Assets/Res/Prefabs/UI/UIRoot.prefab",
+      "packages/com.ai.testrun.editor/Editor/Core/AIEditorScreenshotCapture.cs"
     ]
   }
 }
