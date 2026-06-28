@@ -1,0 +1,10 @@
+{
+  "name": "com.ai.ui-builder",
+  "version": "0.1.0",
+  "displayName": "AI UI Builder",
+  "description": "仅 Editor 使用的语义辅助包，用于直接维护 UGUI Prefab、校验和低层布局操作。",
+  "unity": "6000.0",
+  "author": {
+    "name": "AI Project"
+  }
+}

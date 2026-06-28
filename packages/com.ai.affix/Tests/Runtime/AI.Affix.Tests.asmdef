@@ -1,0 +1,22 @@
+{
+  "name": "AI.Affix.Tests",
+  "rootNamespace": "AI.Affix.Tests",
+  "references": [
+    "AI.Affix.Runtime",
+    "AI.GameplayTags.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "noEngineReferences": false
+}

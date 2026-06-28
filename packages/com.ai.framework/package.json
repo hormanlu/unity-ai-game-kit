@@ -1,0 +1,20 @@
+{
+  "name": "com.ai.framework",
+  "displayName": "AI Framework",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "将 AI 原子能力包组合为面向子系统运行时服务的集成框架。",
+  "keywords": [
+    "ai",
+    "framework",
+    "integration",
+    "subsystem"
+  ],
+  "dependencies": {
+    "com.ai.core.subsystem": "0.1.0",
+    "com.ai.assets": "0.1.0",
+    "com.ai.ui": "0.1.0",
+    "com.ai.event": "0.1.0",
+    "com.ai.gameplaytags": "0.1.0"
+  }
+}

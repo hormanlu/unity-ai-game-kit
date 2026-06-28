@@ -1,0 +1,13 @@
+{
+  "name": "com.ai.assets",
+  "version": "0.1.0",
+  "displayName": "AI Assets",
+  "description": "面向 AI Unity 项目的原子异步资源加载抽象。",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.addressables": "2.11.1"
+  },
+  "author": {
+    "name": "AIInteraction"
+  }
+}

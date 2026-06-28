@@ -1,0 +1,19 @@
+{
+  "schema": "ai.testrun.request",
+  "protocolVersion": "0.1.0",
+  "requestId": "testrun-live-video-begin",
+  "projectName": "UnityAIGameKitProject",
+  "executionMode": 2,
+  "suite": "AI.TestRun.LiveVideo",
+  "target": "TestRun live editor video begin",
+  "timeoutMs": 10000,
+  "steps": [
+    {
+      "stepId": "capture-video-begin",
+      "command": "capture.video",
+      "target": "testrun_live_video",
+      "argsJson": "{\"action\":\"begin\",\"outputKind\":\"mp4\",\"artifactName\":\"testrun-live-video\",\"width\":1280,\"height\":720,\"targetFps\":30}",
+      "timeoutMs": 5000
+    }
+  ]
+}

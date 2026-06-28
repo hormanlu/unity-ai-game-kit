@@ -1,0 +1,67 @@
+{
+  "schema": "unity-ai-game-kit.manifest",
+  "schemaVersion": "0.1.0",
+  "kitName": "unity-ai-game-kit",
+  "kitVersion": "0.1.0-dev",
+  "unity": {
+    "baseline": "6000.0",
+    "recommended": "6000.0 或更新版本"
+  },
+  "defaultTemplate": "unity-minimal",
+  "templates": [
+    {
+      "id": "unity-minimal",
+      "path": "templates/unity-minimal",
+      "description": "Unity AI Game Kit 最小项目骨架。"
+    }
+  ],
+  "packages": [
+    "com.ai.core.subsystem",
+    "com.ai.event",
+    "com.ai.gameplaytags",
+    "com.ai.assets",
+    "com.ai.ui",
+    "com.ai.framework",
+    "com.ai.ui-builder",
+    "com.ai.testrun.core",
+    "com.ai.testrun.editor",
+    "com.ai.affix",
+    "com.ai.gameplayability"
+  ],
+  "standards": [
+    "standards/package-boundaries.md",
+    "standards/unity-code-generation.md",
+    "standards/feature-implementation-flow.md",
+    "standards/testrun-automation.md",
+    "standards/ui-prefab-direct-authoring.md",
+    "standards/data-pipeline.md",
+    "standards/git-submodule-sync.md",
+    "standards/unity-engineering-guidelines.md",
+    "standards/common-pitfalls.md"
+  ],
+  "generatedProject": {
+    "lockFile": "gamekit.lock",
+    "unityProjectRoot": "Game/UnityProject",
+    "packageInstallMode": "embedded-copy"
+  },
+  "verification": {
+    "requiredPaths": [
+      "AGENTS.md",
+      ".gitignore",
+      ".gitattributes",
+      "Docs/README.md",
+      "Tools/README.md",
+      "Tools/testrun_cli.py",
+      "Generated/README.md",
+      "Generated/.gitkeep",
+      "Game/UnityProject/Packages/manifest.json",
+      "Game/UnityProject/ProjectSettings/ProjectVersion.txt",
+      "Game/UnityProject/ProjectSettings/ProjectSettings.asset",
+      "Game/UnityProject/ProjectSettings/EditorBuildSettings.asset",
+      "Game/UnityProject/Assets/Bootstrap.unity",
+      "Game/UnityProject/Assets/Bootstrap.unity.meta",
+      "Docs/Data/TestRun/Framework/testrun-package-smoke.json",
+      "gamekit.lock"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "com.ai.testrun.core",
+  "displayName": "AI TestRun Core",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "面向 AI Unity 自动化的 JSON-first TestRun 协议模型和报告抽象。",
+  "keywords": [
+    "ai",
+    "testrun",
+    "automation",
+    "protocol"
+  ]
+}

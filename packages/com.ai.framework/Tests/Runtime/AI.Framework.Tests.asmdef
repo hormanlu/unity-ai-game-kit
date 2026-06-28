@@ -1,0 +1,22 @@
+{
+  "name": "AI.Framework.Tests",
+  "rootNamespace": "AI.Framework.Tests",
+  "references": [
+    "AI.Framework.Runtime",
+    "AI.GameplayTags.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "noEngineReferences": false
+}

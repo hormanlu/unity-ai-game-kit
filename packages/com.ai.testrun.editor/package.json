@@ -1,0 +1,16 @@
+{
+  "name": "com.ai.testrun.editor",
+  "displayName": "AI TestRun Editor Automation",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "面向 Unity Editor batch 和 live 执行的 Editor 侧 TestRun 自动化辅助能力。",
+  "keywords": [
+    "ai",
+    "testrun",
+    "automation",
+    "editor"
+  ],
+  "dependencies": {
+    "com.ai.testrun.core": "0.1.0"
+  }
+}

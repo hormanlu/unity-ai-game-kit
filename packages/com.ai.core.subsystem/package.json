@@ -1,0 +1,13 @@
+{
+  "name": "com.ai.core.subsystem",
+  "displayName": "AI Core Subsystem",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "面向 Unity 项目的 AI 子系统运行时内核，提供 App/World/Feature 生命周期 Host。",
+  "keywords": [
+    "ai",
+    "subsystem",
+    "runtime",
+    "lifecycle"
+  ]
+}

@@ -1,0 +1,163 @@
+# =============================================
+# OS / Editor
+# =============================================
+.DS_Store
+.DS_Store?
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+.vs/
+.idea/
+.vscode/
+*.iml
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+*.swp
+*.swo
+
+# =============================================
+# AI / Local Debug
+# =============================================
+.dbg/
+.trae/
+debug-*.md
+*.log
+*.trace
+*.prof
+*.stackdump
+sysinfo.txt
+crashlytics-build.properties
+
+# =============================================
+# AI / Tool / Test Temporary Artifacts
+# =============================================
+# Generated 是 AI 开发临时产物固定落点，只保留目录与说明。
+Generated/**
+!Generated/
+!Generated/README.md
+!Generated/.gitkeep
+
+/Reports/
+/MemoryCaptures/
+/Recordings/
+
+# =============================================
+# Unity Projects Under Game/
+# =============================================
+/Game/**/[Ll]ibrary/
+/Game/**/[Tt]emp/
+/Game/**/[Oo]bj/
+/Game/**/[Bb]uild/
+/Game/**/[Bb]uilds/
+/Game/**/[Ll]ogs/
+/Game/**/[Uu]ser[Ss]ettings/
+/Game/**/[Mm]emory[Cc]aptures/
+/Game/**/.utmp/
+
+/Game/**/*.csproj
+/Game/**/*.unityproj
+/Game/**/*.sln
+/Game/**/*.slnx
+/Game/**/*.pdb
+/Game/**/*.mdb
+
+# Unity Packages should keep manifest and lock files, but ignore transient backups.
+/Game/**/[Pp]ackages/packages-lock.json.bak
+
+# Unity generated Addressables / copied runtime data.
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Aa]ndroid.meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Aa]ndroid/
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Ii][Oo][Ss].meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Ii][Oo][Ss]/
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Ss]tandalone*.meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Ss]tandalone*/
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Mm]ac[Oo][Ss].meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Mm]ac[Oo][Ss]/
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Oo][Ss][Xx].meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Oo][Ss][Xx]/
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Ww]indows.meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Ww]indows/
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/link.xml
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/link.xml.meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/ProfileDataSourceSettings.asset
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/ProfileDataSourceSettings.asset.meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/Game/**/[Aa]ssets/[Ss]treaming[Aa]ssets/aa.meta
+/Game/**/[Aa]ssets/[Ss]treaming[Aa]ssets/aa/
+
+# Generated runtime bytes are rebuilt from source data.
+/Game/**/GameData/Bytes/*.bytes
+
+# Unity crash dumps and builds.
+*.apk
+*.aab
+*.app
+*.unitypackage
+
+# Keep Unity .meta files tracked unless the paired asset is ignored by a rule above.
+!/Game/**/[Aa]ssets/**/*.meta
+
+# Re-ignore generated Addressables metadata after the generic Unity .meta allow-list.
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Aa]ndroid.meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Ii][Oo][Ss].meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Ss]tandalone*.meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Mm]ac[Oo][Ss].meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Oo][Ss][Xx].meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Ww]indows.meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/link.xml.meta
+/Game/**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/ProfileDataSourceSettings.asset.meta
+
+# =============================================
+# Tools / Dependencies
+# =============================================
+/Tools/**/node_modules/
+/Tools/**/bin/
+/Tools/**/obj/
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+.vite/
+*.pyc
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Validation caches.
+**/replica-report.json
+
+# NuGet cache copied during local tool runs.
+*.nupkg
+
+# =============================================
+# Optional: reverse-engineering / decompiler outputs
+# 仅当项目涉及游戏逆向/拆包时启用；通用项目可忽略本段。
+# =============================================
+*.jad
+*.class
+*.dex.tmp
+*.bak
+*.orig
+*.rej
+apktool.yml
+unknown/
+original/
+smali_classes*/

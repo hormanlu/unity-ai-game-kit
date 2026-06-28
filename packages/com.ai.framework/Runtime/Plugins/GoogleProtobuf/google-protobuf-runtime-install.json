@@ -1,0 +1,37 @@
+{
+    "tool":  "google-protobuf-runtime",
+    "installedAtUtc":  "2026-05-22T10:27:22.8765231Z",
+    "unityPluginsRoot":  "Game/UnityProject/Packages/com.ai.framework/Runtime/Plugins/GoogleProtobuf",
+    "packages":  [
+                     {
+                         "packageId":  "Google.Protobuf",
+                         "version":  "3.35.0",
+                         "sourceDllPath":  "Tools/ProtoDataPipeline/ThirdParty/nuget/google.protobuf.3.35.0/lib/netstandard2.0/Google.Protobuf.dll",
+                         "targetDllPath":  "Game/UnityProject/Packages/com.ai.framework/Runtime/Plugins/GoogleProtobuf/Google.Protobuf.dll"
+                     },
+                     {
+                         "packageId":  "System.Memory",
+                         "version":  "4.6.3",
+                         "sourceDllPath":  "Tools/ProtoDataPipeline/ThirdParty/nuget/system.memory.4.6.3/lib/netstandard2.0/System.Memory.dll",
+                         "targetDllPath":  "Game/UnityProject/Packages/com.ai.framework/Runtime/Plugins/GoogleProtobuf/System.Memory.dll"
+                     },
+                     {
+                         "packageId":  "System.Buffers",
+                         "version":  "4.6.1",
+                         "sourceDllPath":  "Tools/ProtoDataPipeline/ThirdParty/nuget/system.buffers.4.6.1/lib/netstandard2.0/System.Buffers.dll",
+                         "targetDllPath":  "Game/UnityProject/Packages/com.ai.framework/Runtime/Plugins/GoogleProtobuf/System.Buffers.dll"
+                     },
+                     {
+                         "packageId":  "System.Numerics.Vectors",
+                         "version":  "4.6.1",
+                         "sourceDllPath":  "Tools/ProtoDataPipeline/ThirdParty/nuget/system.numerics.vectors.4.6.1/lib/netstandard2.0/System.Numerics.Vectors.dll",
+                         "targetDllPath":  "Game/UnityProject/Packages/com.ai.framework/Runtime/Plugins/GoogleProtobuf/System.Numerics.Vectors.dll"
+                     },
+                     {
+                         "packageId":  "System.Runtime.CompilerServices.Unsafe",
+                         "version":  "6.1.2",
+                         "sourceDllPath":  "Tools/ProtoDataPipeline/ThirdParty/nuget/system.runtime.compilerservices.unsafe.6.1.2/lib/netstandard2.0/System.Runtime.CompilerServices.Unsafe.dll",
+                         "targetDllPath":  "Game/UnityProject/Packages/com.ai.framework/Runtime/Plugins/GoogleProtobuf/System.Runtime.CompilerServices.Unsafe.dll"
+                     }
+                 ]
+}

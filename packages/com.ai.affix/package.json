@@ -1,0 +1,18 @@
+{
+  "name": "com.ai.affix",
+  "displayName": "AI Affix",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "独立词缀核心包：AffixDef、Registry、来源聚合、加权抽样、品质掉落、Buff/Debuff 叠层与跨系统编译入口。只表达构筑变化，不直接依赖 GAS、Battle、装备、天赋或存档业务。",
+  "keywords": [
+    "ai",
+    "affix",
+    "modifier",
+    "loot",
+    "build",
+    "roguelite"
+  ],
+  "dependencies": {
+    "com.ai.gameplaytags": "0.1.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "com.ai.gameplayability",
+  "displayName": "AI Gameplay Ability",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "Unity 版 GAS（GameplayAbilitySystem）：AttributeSet / GameplayAbility / GameplayEffect / GameplayCue / AbilitySystem 容器。词缀核心已独立到 com.ai.affix，本包仅保留 Affix -> GameplayEffect 编译桥。架构详见 Docs/Technical/Framework/AbilitySystem.md。",
+  "keywords": [
+    "ai",
+    "gameplay-ability",
+    "gas",
+    "ability-system",
+    "attribute",
+    "effect"
+  ],
+  "dependencies": {
+    "com.ai.affix": "0.1.0",
+    "com.ai.gameplaytags": "0.1.0"
+  }
+}

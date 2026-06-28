@@ -1,0 +1,54 @@
+{
+  "schema": "ai.testrun.request",
+  "protocolVersion": "0.1.0",
+  "requestId": "testrun-package-smoke",
+  "projectName": "UnityAIGameKitProject",
+  "executionMode": 1,
+  "suite": "AI.TestRun.DataDrivenSmoke",
+  "target": "TestRun package JSON request smoke",
+  "timeoutMs": 30000,
+  "steps": [
+    {
+      "stepId": "protocol-valid",
+      "command": "testrun.assertProtocol",
+      "target": "",
+      "argsJson": "",
+      "timeoutMs": 1000
+    },
+    {
+      "stepId": "ping",
+      "command": "testrun.ping",
+      "target": "",
+      "argsJson": "",
+      "timeoutMs": 1000
+    },
+    {
+      "stepId": "testrun-package-exists",
+      "command": "editor.assertPathExists",
+      "target": "packages/com.ai.testrun.editor",
+      "argsJson": "",
+      "timeoutMs": 1000
+    },
+    {
+      "stepId": "bootstrap-scene-exists",
+      "command": "editor.assertSceneExists",
+      "target": "Assets/Bootstrap.unity",
+      "argsJson": "",
+      "timeoutMs": 1000
+    },
+    {
+      "stepId": "open-bootstrap-scene",
+      "command": "editor.openScene",
+      "target": "Assets/Bootstrap.unity",
+      "argsJson": "",
+      "timeoutMs": 5000
+    },
+    {
+      "stepId": "video-protocol-recognized",
+      "command": "capture.video",
+      "target": "testrun_smoke_video",
+      "argsJson": "{\"action\":\"probe\",\"outputKind\":\"mp4\",\"artifactName\":\"testrun-smoke-video\"}",
+      "timeoutMs": 1000
+    }
+  ]
+}

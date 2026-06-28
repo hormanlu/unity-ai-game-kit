@@ -1,0 +1,22 @@
+﻿{
+  "name": "AI.TestRun.Tests",
+  "rootNamespace": "AI.TestRun.Tests",
+  "references": [
+    "AI.TestRun.Core",
+    "AI.TestRun.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "noEngineReferences": false
+}

@@ -1,0 +1,21 @@
+{
+  "name": "AI.Framework.Runtime",
+  "rootNamespace": "AI.Framework",
+  "references": [
+    "AI.Core.Subsystem.Runtime",
+    "AI.Assets.Runtime",
+    "AI.UI.Runtime",
+    "AI.Event.Runtime",
+    "AI.Event.Subsystem.Runtime",
+    "AI.GameplayTags.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

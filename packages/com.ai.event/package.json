@@ -1,0 +1,16 @@
+{
+  "name": "com.ai.event",
+  "displayName": "AI Event System",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "面向 AI Unity 项目的类型安全、低 GC 事件总线与子系统桥接。",
+  "keywords": [
+    "ai",
+    "event",
+    "event-bus",
+    "subsystem"
+  ],
+  "dependencies": {
+    "com.ai.core.subsystem": "0.1.0"
+  }
+}

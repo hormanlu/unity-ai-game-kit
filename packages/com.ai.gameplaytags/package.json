@@ -1,0 +1,13 @@
+{
+  "name": "com.ai.gameplaytags",
+  "displayName": "AI Gameplay Tags",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "面向 AI Unity 项目的层级 Gameplay Tags、容器和查询能力。",
+  "keywords": [
+    "ai",
+    "gameplay-tags",
+    "tags",
+    "query"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "AI.Event.Subsystem.Runtime",
+  "rootNamespace": "AI.Event.Subsystem",
+  "references": [
+    "AI.Event.Runtime",
+    "AI.Core.Subsystem.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

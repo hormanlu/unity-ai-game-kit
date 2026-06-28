@@ -1,0 +1,17 @@
+﻿{
+    "name": "AI.GameplayAbility.Runtime",
+    "rootNamespace": "AI.GameplayAbility",
+    "references": [
+        "AI.Affix.Runtime",
+        "AI.GameplayTags.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}
