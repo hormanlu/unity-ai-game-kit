@@ -398,10 +398,10 @@ kit 的 `.gitattributes` 已将常见图片、字体、音频、视频、归档�
 | 插件/思想 | 用途 | 建议 |
 |---|---|---|
 | UniTask | async/await 异步优化 | 可考虑，但需统一取消和异常规范 |
-| DOTween | UI/表现补间 | 可考虑，需封装，避免业务到处直接调用 |
+| DOTween | UI/表现补间 | kit 私有仓默认内置；业务仍需通过项目级 Motion/Tween facade 使用，避免到处直接调用 |
 | R3/UniRx | 响应式事件流 | 谨慎引入，避免简单项目过度响应式 |
 | VContainer/Zenject | DI 容器 | 默认不建议，子系统依赖通常已够用 |
-| Odin Inspector | 编辑器效率 | 商业授权明确后可用于工具提效 |
+| Odin Inspector | 编辑器效率 | kit 私有仓默认内置；仅用于 Editor/工具提效，Runtime 逻辑不得强依赖 Odin 编辑器 API |
 | Newtonsoft.Json | JSON 解析 | 仅在必要时引入，注意 IL2CPP/AOT |
 | Addressables | 资源管理 | 中长期推荐，但需要规范分组和 Analyze |
 
@@ -413,6 +413,12 @@ kit 的 `.gitattributes` 已将常见图片、字体、音频、视频、归档�
 - 是否支持 Unity 6000.x。
 - 许可证是否允许项目使用。
 - 谁负责版本升级和踩坑维护。
+
+私有 kit 默认内置插件：
+
+- `DOTween` 存放于 `packages/com.demigiant.dotween/`，模板通过 `Packages/manifest.json` 的本地 file package 引用。
+- `Odin Inspector` 存放于模板工程 `Assets/Plugins/Sirenix/`，随新项目复制；仓库保持私有，不向公开仓分发商业插件文件。
+- `DOTWEEN`、`ODIN_INSPECTOR` 相关 scripting define 必须与实际插件文件同步，不能只保留 define 而缺插件。
 
 ## 10. 测试、校验和质量门禁
 

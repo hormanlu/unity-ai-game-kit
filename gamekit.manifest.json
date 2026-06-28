@@ -26,7 +26,8 @@
     "com.ai.testrun.core",
     "com.ai.testrun.editor",
     "com.ai.affix",
-    "com.ai.gameplayability"
+    "com.ai.gameplayability",
+    "com.demigiant.dotween"
   ],
   "standards": [
     "standards/package-boundaries.md",
@@ -113,7 +114,17 @@
       "Game/UnityProject/Assets/Settings/RenderPipeline/GameKit_URP_Renderer.asset",
       "Game/UnityProject/Assets/Settings/RenderPipeline/GameKit_UniversalRenderPipelineGlobalSettings.asset",
       "Game/UnityProject/ProjectSettings/GraphicsSettings.asset",
-      "Game/UnityProject/ProjectSettings/QualitySettings.asset"
+      "Game/UnityProject/ProjectSettings/QualitySettings.asset",
+      "packages/com.demigiant.dotween/package.json",
+      "packages/com.demigiant.dotween/DOTween/DOTween.dll",
+      "packages/com.demigiant.dotween/DOTween/Modules/DOTweenModuleUI.cs",
+      "Game/UnityProject/Assets/Plugins.meta",
+      "Game/UnityProject/Assets/Plugins/Sirenix.meta",
+      "Game/UnityProject/Assets/Plugins/Sirenix/Readme.txt",
+      "Game/UnityProject/Assets/Plugins/Sirenix/Assemblies/Sirenix.OdinInspector.Attributes.dll",
+      "Game/UnityProject/Assets/Plugins/Sirenix/Assemblies/Sirenix.OdinInspector.Editor.dll",
+      "Game/UnityProject/Assets/Plugins/Sirenix/Assemblies/Sirenix.Serialization.dll",
+      "Game/UnityProject/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/InspectorConfig.asset"
     ]
   }
 }

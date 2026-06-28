@@ -1,0 +1,11 @@
+{
+  "name": "com.demigiant.dotween",
+  "version": "1.2.825",
+  "displayName": "DOTween",
+  "description": "Embedded DOTween free package from Demigiant official distribution. Keep plugin usage behind project-level motion facades.",
+  "unity": "2018.4",
+  "author": {
+    "name": "Demigiant",
+    "url": "https://dotween.demigiant.com"
+  }
+}

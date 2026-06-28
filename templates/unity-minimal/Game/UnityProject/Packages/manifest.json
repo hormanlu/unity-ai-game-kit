@@ -4,16 +4,17 @@
     "com.unity.ugui": "2.0.0",
     "com.unity.addressables": "2.11.1",
     "com.unity.test-framework": "1.4.6",
+    "com.ai.affix": "file:../../../../../packages/com.ai.affix",
+    "com.ai.assets": "file:../../../../../packages/com.ai.assets",
     "com.ai.core.subsystem": "file:../../../../../packages/com.ai.core.subsystem",
     "com.ai.event": "file:../../../../../packages/com.ai.event",
-    "com.ai.gameplaytags": "file:../../../../../packages/com.ai.gameplaytags",
-    "com.ai.assets": "file:../../../../../packages/com.ai.assets",
-    "com.ai.ui": "file:../../../../../packages/com.ai.ui",
     "com.ai.framework": "file:../../../../../packages/com.ai.framework",
-    "com.ai.ui-builder": "file:../../../../../packages/com.ai.ui-builder",
+    "com.ai.gameplayability": "file:../../../../../packages/com.ai.gameplayability",
+    "com.ai.gameplaytags": "file:../../../../../packages/com.ai.gameplaytags",
     "com.ai.testrun.core": "file:../../../../../packages/com.ai.testrun.core",
     "com.ai.testrun.editor": "file:../../../../../packages/com.ai.testrun.editor",
-    "com.ai.affix": "file:../../../../../packages/com.ai.affix",
-    "com.ai.gameplayability": "file:../../../../../packages/com.ai.gameplayability"
+    "com.ai.ui": "file:../../../../../packages/com.ai.ui",
+    "com.ai.ui-builder": "file:../../../../../packages/com.ai.ui-builder",
+    "com.demigiant.dotween": "file:../../../../../packages/com.demigiant.dotween"
   }
 }
